@@ -25,7 +25,7 @@ Ekip değişiklikleri kontrol ediyor, eksik veya hatalı yerler varsa düzeltilm
 Her şey onaylandıktan sonra main branch'e merge ediliyor ve issue kapatılıyor.
 
 ##Hâlâ anlamadıklarım
-Merge ve merge conflict: kısmını tam anlamadım
+Merge ve merge conflict kısmını tam anlamadım
 
 
 
