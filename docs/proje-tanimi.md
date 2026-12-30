@@ -10,13 +10,15 @@ Kullanıcılar:
 - **Öğrenci:** Testi çözer, bölüm ve pozisyon sayfalarını okur. Üye olmaz.
 - **Site yöneticisi (admin):** Giriş yapar; bölüm, pozisyon, soru ve yol haritası içeriğini ekler ve düzenler.
 
-## 2. Öğrenci tarafı: ekranlar ve kullanım akışı
+İş bölümü: Her özelliği bir kişi baştan sona yapar (öğrenci sayfası, admin ekranı, tablo, API).
+
+## 2. Test ve puanlama
 _Yazan: Aysima (Issue #7)_
 
-## 3. Admin paneli: ekranlar ve kullanım akışı
+## 3. Bölümler ve admin girişi
 _Yazan: Zümral (Issue #8)_
 
-## 4. Tutulacak veriler ve test puanlama kuralı
+## 4. Pozisyonlar ve yol haritası
 _Yazan: Ayşenur (Issue #9)_
 
 ## 5. v1'de olmayacaklar
